@@ -47,35 +47,35 @@ export default function Navbar({ loginedusername }) {
                                 <li onClick={() => setopenmenu(!openmenu)} ><Link style={{
                                     borderBottom: location.pathname === "/" ? "2px solid red" : ""
                                 }} to={"/"}>Home</Link></li>
-                                <li onClick={() => setopenmenu(!openmenu)} ><Link style={{
+                                {/* <li onClick={() => setopenmenu(!openmenu)} ><Link style={{
                                     borderBottom: location.pathname === "/about" ? "2px solid red" : ""
-                                }} to={"/about"}>About</Link></li>
+                                }} to={"/about"}>About</Link></li> */}
                                 <li onClick={() => setopenmenu(!openmenu)} ><Link style={{
                                     borderBottom: location.pathname === "/menus" ? "2px solid red" : ""
                                 }} to={"/menus"}>Menu</Link></li>
                                 {/* <li onClick={() => setopenmenu(!openmenu)} ><Link style={{
                                     borderBottom: location.pathname === "/reservation" ? "2px solid red" : ""
                                 }} to={"/reservation"}>Reservation</Link></li> */}
-                                <li onClick={() => setopenmenu(!openmenu)} ><Link style={{
+                                {/* <li onClick={() => setopenmenu(!openmenu)} ><Link style={{
                                     borderBottom: location.pathname === "/contact" ? "2px solid red" : ""
-                                }} to={"/contact"}>Contact</Link></li>
+                                }} to={"/contact"}>Contact</Link></li> */}
                                 <li onClick={() => setopenmenu(!openmenu)} ><Link to={'/profile'}>{loginedusername}</Link></li></> :
                             <>
                                 <li onClick={() => setopenmenu(!openmenu)} ><Link style={{
                                     borderBottom: location.pathname === "/" ? "2px solid red" : ""
                                 }} to={"/"}>Home</Link></li>
-                                <li onClick={() => setopenmenu(!openmenu)} ><Link style={{
+                                {/* <li onClick={() => setopenmenu(!openmenu)} ><Link style={{
                                     borderBottom: location.pathname === "/about" ? "2px solid red" : ""
-                                }} to={"/about"}>About</Link></li>
+                                }} to={"/about"}>About</Link></li> */}
                                 <li onClick={() => setopenmenu(!openmenu)} ><Link style={{
                                     borderBottom: location.pathname === "/menus" ? "2px solid red" : ""
                                 }} to={"/menus"}>Menu</Link></li>
                                 {/* <li onClick={() => setopenmenu(!openmenu)} ><Link style={{
                                     borderBottom: location.pathname === "/reservation" ? "2px solid red" : ""
                                 }} to={"/reservation"}>Reservation</Link></li> */}
-                                <li onClick={() => setopenmenu(!openmenu)} ><Link style={{
+                                {/* <li onClick={() => setopenmenu(!openmenu)} ><Link style={{
                                     borderBottom: location.pathname === "/contact" ? "2px solid red" : ""
-                                }} to={"/contact"}>Contact</Link></li>
+                                }} to={"/contact"}>Contact</Link></li> */}
                                 
                                 <li onClick={() => setopenmenu(!openmenu)} ><Link style={{
                                     borderBottom: location.pathname === "/login" ? "2px solid red" : ""

@@ -8,3 +8,11 @@ button a{
     text-decoration: none;
     color: white;
 }
+body {
+  font-family: 'DM Sans', sans-serif;
+}
+
+h1, h2, h3, h4, .logo {
+  font-family: 'Outfit', sans-serif;
+  font-weight: 800;
+}

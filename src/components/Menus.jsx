@@ -66,7 +66,7 @@ export default function Menus() {
               <div className="imgbox">
                 <img src={data.strMealThumb} alt={data.strMeal} />
               </div>
-              <p>{data.strMeal}</p>
+              <p>{data.strMeal} <span style={{ color: "red" }}>{data.strYoutube ? "(Video Available)" : ""}</span> </p>
               <button onClick={() => {
                 const currentId = allfoods.filter((prev) => prev.idMeal === data.idMeal)
                 Setselectedfoodid(currentId)
@@ -92,14 +92,19 @@ export default function Menus() {
                 <img src={data.strMealThumb} alt={data.strMeal} />
               </div>
               <div className="right_text">
-                <h2>{data.strMeal}</h2>
+                <h2>{data.strMeal} </h2>
                 <p>Instructions:</p>
                 <div className="instruction_text">
                   <p>{data.strInstructions}</p>
                 </div>
                 <button >Add to Later</button>
                 <button ><Link to={data.strSource} target='_blank'>View full detail</Link> </button>
-                <button >View Video </button>
+                {
+                  data.strYoutube ? (
+                    <button ><Link to={data.strYoutube} target='_blank'>View on Youtube</Link> </button>
+                  ) : (<></>
+                  )
+                }
               </div>
             </div>
           ))}
