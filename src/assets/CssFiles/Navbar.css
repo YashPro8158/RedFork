@@ -1,0 +1,80 @@
+nav {
+    width: 100%;
+    height: auto;
+    padding: 20px 10px;
+    margin: 0px auto;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.2);
+    position: fixed;
+    z-index: 10000;
+    background-color: white;
+}
+
+a {
+    text-decoration: none;
+}
+
+nav ul li {
+    display: inline-block;
+}
+
+nav ul li {
+    padding: 0px 5px;
+}
+
+nav ul li a {
+    padding: 10px 7px;
+    text-decoration: none;
+    letter-spacing: 2px;
+    transition: all ease-in-out 0.3s;
+    color: rgba(0, 0, 0, 0.8);
+    border-bottom: 2px solid transparent;
+}
+
+nav ul li a:hover {
+    transition: all ease-in-out 0.3s;
+    border-bottom: 2px solid red;
+    color: red;
+}
+
+.leftlogo img {
+    width: 90px;
+}
+
+.menuicon {
+    padding: 10px 14px;
+    background: none;
+    background-color: #e8281a;
+    outline: none;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+@media only screen and (max-width: 863px) {
+    nav .rightlogo li {
+        display: block;
+        padding: 15px 0px;
+    }
+
+    nav .rightlogo {
+        display: block;
+        position: absolute;
+        z-index: 1000;
+        top: 100%;
+        width: 100%;
+        padding: 20px 10px;
+        background-color: white;
+        text-align: center;
+        transition: all ease-in-out 0.3s;
+    }
+
+}
+
+@media only screen and (max-width: 768px) {
+    nav .rightlogo li {
+        display: block;
+    }
+}

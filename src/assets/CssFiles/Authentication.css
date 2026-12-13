@@ -1,0 +1,58 @@
+form {
+    width: 80%;
+    margin: 0px auto;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+form input,
+form button {
+    margin: 14px 0px;
+    padding: 12px 15px;
+}
+
+form input {
+    width: 40%;
+    border-radius: 20px;
+    border: 1px solid rgba(0, 0, 0, 0.5);
+    outline: none;
+}
+
+form input:focus {
+    border: 1px solid red;
+}
+
+form button {
+    width: 40%;
+    outline: none;
+    border: none;
+    background-color: #e8281a;
+    padding: 10px 20px;
+    color: white;
+    margin: 10px 3px;
+    font-size: 0.7 em;
+    letter-spacing: 2px;
+    cursor: pointer;
+    border-radius: 10px;
+    border: 1px solid transparent;
+    transition: all ease-in-out 0.3s;
+}
+
+@media only screen and (max-width:768px) {
+
+    form button {
+        width: 80%;
+    }
+
+    form {
+        padding: 150px 10px;
+        height: auto;
+    }
+
+    form input {
+        width: 90%;
+    }
+    }
